@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+
+# Local credentials and raw study exports
+.env
+.env.*
+.aws/
+*.pem
+*.key
+*.csv
+file-task-events*.json
+*pilot*.json
+*practice*.json
